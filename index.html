@@ -1,102 +1,402 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Colégio Estadual Castelo Branco</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Colégio Estadual do Campo Castelo Branco</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eef8ff;
+    color:#003366;
+}
+
+header{
+    background:#b8e3ff;
+    padding:40px;
+    text-align:center;
+}
+
+header h1{
+    font-size:42px;
+}
+
+header h2{
+    margin-top:10px;
+    font-weight:normal;
+}
+
+nav{
+    background:#ffffff;
+    padding:15px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    box-shadow:0 2px 5px rgba(0,0,0,.2);
+}
+
+nav a{
+    color:#003366;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    margin:20px 0;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+}
+
+.card h2{
+    color:#0077b6;
+    margin-bottom:15px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.item{
+    background:#dff4ff;
+    border-radius:10px;
+    padding:20px;
+    transition:.3s;
+}
+
+.item:hover{
+    transform:scale(1.03);
+}
+
+footer{
+    background:#b8e3ff;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+</style>
+
 </head>
+
 <body>
 
 <header>
-    <h1>Colégio Estadual Castelo Branco</h1>
-    <h2>Ensino Fundamental e Médio em Tempo Integral</h2>
-    <p>Carga Horária: 35 horas semanais</p>
+
+<h1>Colégio Estadual do Campo Castelo Branco</h1>
+
+<h2>
+Ensino Fundamental e Médio em Tempo Integral
+</h2>
+
+<p>
+Educação Pública de Qualidade • Formação Integral • 35 horas semanais
+</p>
+
 </header>
 
-<main>
-    <section>
-        <h3>Sobre a Escola</h3>
-        <p>
-            O Colégio Estadual Castelo Branco oferece Ensino Fundamental
-            e Ensino Médio em Tempo Integral, promovendo uma formação
-            integral dos estudantes com foco na aprendizagem,
-            cidadania e desenvolvimento de competências.
-        </p>
-    </section>
+<nav>
 
-    <section>
-        <h3>Modalidade</h3>
-        <ul>
-            <li>Ensino Fundamental</li>
-            <li>Ensino Médio</li>
-            <li>Tempo Integral</li>
-            <li>35 horas semanais</li>
-        </ul>
-    </section>
+<a href="#sobre">Sobre</a>
+<a href="#salas">Salas Temáticas</a>
+<a href="#componentes">Componentes Curriculares</a>
+<a href="#laboratorios">Laboratórios</a>
+<a href="#contato">Contato</a>
 
-    <section>
-        <h3>Contato</h3>
-        <p>Email: contato@escola.edu.br</p>
-        <p>Telefone: (00) 0000-0000</p>
-    </section>
-</main>
+</nav>
+
+<section id="sobre">
+
+<div class="card">
+
+<h2>Sobre a Escola</h2>
+
+<p>
+
+O Colégio Estadual do Campo Castelo Branco oferece Ensino Fundamental
+e Ensino Médio em Tempo Integral, proporcionando aos estudantes uma
+formação integral baseada no conhecimento científico, tecnológico,
+cultural e humano.
+
+A organização pedagógica conta com salas temáticas, onde cada
+componente curricular possui um ambiente próprio,
+favorecendo metodologias inovadoras e aprendizagem significativa.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="salas">
+
+<div class="card">
+
+<h2>Salas Temáticas</h2>
+
+<div class="grid">
+
+<div class="item">
+
+<h3>📐 Sala de Matemática</h3>
+
+<p>
+
+Espaço destinado ao desenvolvimento do raciocínio lógico,
+geometria, álgebra, estatística, jogos matemáticos,
+materiais manipuláveis e tecnologia.
+
+</p>
+
+</div>
+
+<div class="item">
+
+<h3>📚 Sala de Linguagens</h3>
+
+<p>
+
+Português, Literatura, Arte,
+Educação Física e Língua Inglesa.
+
+Projetos de leitura, produção textual,
+apresentações culturais e comunicação.
+
+</p>
+
+</div>
+
+<div class="item">
+
+<h3>🌎 Sala de Ciências Humanas</h3>
+
+<p>
+
+História, Geografia,
+Filosofia e Sociologia.
+
+Mapas, debates,
+pesquisas e estudos históricos.
+
+</p>
+
+</div>
+
+<div class="item">
+
+<h3>🔬 Sala de Ciências da Natureza</h3>
+
+<p>
+
+Biologia,
+Química
+e Física.
+
+Experimentos,
+pesquisas e atividades práticas.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="componentes">
+
+<div class="card">
+
+<h2>Componentes Curriculares</h2>
+
+<div class="grid">
+
+<div class="item">
+Matemática
+</div>
+
+<div class="item">
+Língua Portuguesa
+</div>
+
+<div class="item">
+Arte
+</div>
+
+<div class="item">
+Educação Física
+</div>
+
+<div class="item">
+Língua Inglesa
+</div>
+
+<div class="item">
+História
+</div>
+
+<div class="item">
+Geografia
+</div>
+
+<div class="item">
+Filosofia
+</div>
+
+<div class="item">
+Sociologia
+</div>
+
+<div class="item">
+Biologia
+</div>
+
+<div class="item">
+Química
+</div>
+
+<div class="item">
+Física
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="laboratorios">
+
+<div class="card">
+
+<h2>Laboratórios</h2>
+
+<div class="grid">
+
+<div class="item">
+
+<h3>💻 Laboratório de Informática</h3>
+
+<p>
+
+Pesquisas,
+programação,
+robótica,
+projetos tecnológicos
+e acesso à internet.
+
+</p>
+
+</div>
+
+<div class="item">
+
+<h3>🧪 Laboratório de Ciências</h3>
+
+<p>
+
+Experimentos práticos
+de Física,
+Química
+e Biologia.
+
+</p>
+
+</div>
+
+<div class="item">
+
+<h3>📖 Biblioteca</h3>
+
+<p>
+
+Espaço de leitura,
+pesquisa,
+literatura,
+projetos e estudos.
+
+</p>
+
+</div>
+
+<div class="item">
+
+<h3>🎨 Espaços Pedagógicos</h3>
+
+<p>
+
+Projetos,
+oficinas,
+feiras,
+apresentações culturais
+e atividades integradoras.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contato">
+
+<div class="card">
+
+<h2>Contato</h2>
+
+<p>
+
+Colégio Estadual do Campo Castelo Branco
+
+</p>
+
+<p>
+
+Ensino Fundamental e Médio em Tempo Integral
+
+</p>
+
+<p>
+
+Carga Horária:
+35 horas semanais
+
+</p>
+
+</div>
+
+</section>
 
 <footer>
-    <p>&copy; 2026 - Colégio Estadual Castelo Branco</p>
+
+© 2026
+
+Colégio Estadual do Campo Castelo Branco
+
 </footer>
 
 </body>
 </html>
-body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background: #f4f4f4;
-}
-
-header {
-    background: #003366;
-    color: white;
-    text-align: center;
-    padding: 30px;
-}
-
-main {
-    width: 80%;
-    margin: auto;
-    padding: 20px;
-}
-
-section {
-    background: white;
-    margin: 20px 0;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 2px 6px rgba(0,0,0,.2);
-}
-
-footer {
-    text-align: center;
-    background: #003366;
-    color: white;
-    padding: 15px;
-}
-# Colégio Estadual Castelo Branco
-
-Site institucional desenvolvido em HTML e CSS.
-
-## Informações
-
-- Ensino Fundamental
-- Ensino Médio
-- Tempo Integral
-- Carga Horária: 35 horas semanais
-
-## Tecnologias
-
-- HTML5
-- CSS3
-
-## Objetivo
-
-Apresentar informações institucionais da escola de forma simples e organizada.
